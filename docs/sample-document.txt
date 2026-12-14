@@ -1,0 +1,11 @@
+DOKUMEN UJI CHATBOT - BUKAN KETENTUAN NYATA
+Versi: 1.0
+
+Bagian 1 - Jam layanan
+Layanan perpustakaan internal tersedia Senin sampai Jumat pukul 09.00 sampai 16.00 WIB.
+
+Bagian 2 - Peminjaman
+Setiap anggota dapat meminjam maksimal tiga buku selama tujuh hari kalender.
+
+Bagian 3 - Perpanjangan
+Perpanjangan dapat dilakukan satu kali selama tiga hari kalender jika tidak ada antrean peminjam.
